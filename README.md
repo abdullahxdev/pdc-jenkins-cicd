@@ -11,3 +11,5 @@ instance. Jenkins then runs the pipeline in `Jenkinsfile`:
 4. **Run**: runs the parallel sum with 1, 2 and 4 threads and prints time and speedup.
 
 The program sums 20 million integers with an OpenMP `reduction(+:sum)`.
+
+Jenkins runs on an AWS EC2 instance (m7i-flex.large, Ubuntu 24.04, ap-southeast-2). `setup/ec2-setup.sh` installs Java 21, Jenkins LTS and gcc on first boot, and `setup/job-config.xml` defines the pipeline job.
